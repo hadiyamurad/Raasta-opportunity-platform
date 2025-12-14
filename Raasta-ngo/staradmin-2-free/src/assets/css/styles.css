@@ -1,0 +1,44 @@
+.schemes-table {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #eee;
+}
+
+.schemes-table th, 
+.schemes-table td {
+    vertical-align: middle;
+    font-size: 0.9rem;
+    padding: 0.55rem 0.75rem;
+    color: #333;
+}
+
+.schemes-table thead th {
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    background-color: #f9fafb;
+    border-bottom: 2px solid #f1f1f1;
+}
+
+.schemes-table tbody tr {
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.schemes-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.schemes-table tbody tr:hover {
+    background-color: #f8f9fa;
+    transition: background 0.2s;
+}
+
+.schemes-table img {
+    border: 1px solid #ddd;
+}
+
+.schemes-table .badge {
+    font-size: 0.75rem;
+    padding: 0.25em 0.6em;
+    border-radius: 8px;
+}
